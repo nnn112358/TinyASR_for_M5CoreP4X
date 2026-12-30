@@ -1,0 +1,16 @@
+# ESP-IDF build artifacts
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+
+# Host build artifacts
+host/build/
+
+# Downloaded models, intermediate work files, and reference clones
+work/
+ref/
+
+# Python cache
+__pycache__/
+*.pyc
